@@ -10,19 +10,23 @@ Version: 0.7
 
 ###Method Documentation 
 
-Function: W5100_Init()
+**Function**: `Ethernet_Init()`
 
+__________________________________________________________________________________________________________________
+**Function**: `int Server_Connect(uint8_t socketMode, uint8_t server_ip_addr[4], uint8_t server_port[2], uint8_t source_port[2])`  
+**Author(s)**: Brandon Pfeifer  
+**Purpose**: Establishes connection to Wi-Pro server over socket 0 using the mode specified by the `socketMode` parameter.   
+**Parameters**:
+ 
+Name          | Defined Values| Description |
+------------- | ------------ | ----------- |
+socketMode  |  TCP_MODE, IPRAW_MODE | Specifies which mode to open socket 0 in     |
+server_ip_addr | N/A | Specifies which IP the module is connecting to |
+server_port | Ex: 0080 | Specifies which port the module is connecting to | 
+source_port | Ex: 0080 | Specifies which port is being opened on the Ethernet Module | 
 
-Function: `int Server_Connect(uint_8 socketMode)`
-
-Parameters: 
-
-socketMode: Pass either TCP 
-
-***
-
-Description: Establishes connection to Wi-Pro server over socket 0 using the mode specified by the `socketMode` parameter. 
-
+**Return Value**: Returns 1 if connection is successful, 0 otherwise. 
+__________________________________________________________________________________________________________________
 Memory_Init() 
 
 SendData()
