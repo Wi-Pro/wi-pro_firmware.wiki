@@ -10,10 +10,10 @@ Version: 0.7
 
 ###Method Documentation 
 
-**Function**: `Ethernet_Init()`
+**Function**: `void Ethernet_Init(uint8_t *mac_addr, uint8_t *local_ip_addr, uint8_t *sub_mask, uint8_t *gtw_addr)`
 
 __________________________________________________________________________________________________________________
-**Function**: `int Server_Connect(uint8_t socketMode, uint8_t server_ip_addr[4], uint8_t server_port[2], uint8_t source_port[2])`  
+**Function**: `int Server_Connect(uint8_t socketMode, uint8_t *server_ip_addr, uint8_t *server_port, uint8_t *source_port)`  
 **Author(s)**: Brandon Pfeifer  
 **Purpose**: Establishes connection to Wi-Pro server over socket 0 using the mode specified by the `socketMode` parameter.   
 **Parameters**:
