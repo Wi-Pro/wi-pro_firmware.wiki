@@ -1,5 +1,8 @@
-### Introduction 
-This driver is designed for the W5100 Ethernet Chip, which is interfaced to an AVR AtMega640 on the Wi-Pro embedded system. 
+### Wiznet W5100 Ethernet Driver
+Version: 0.7
+Filename: EthernetLibrary.c
+Author(s): Brandon Pfeifer
+Date Started: 2/10/2015 
 
 ###Example Code 
 
